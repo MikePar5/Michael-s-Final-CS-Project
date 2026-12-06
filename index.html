@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Michael Parrish - Resume & About Me</title>
+  <style>
+    /* Base Reset & Typography */
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      position: relative;
+      z-index: 0;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      line-height: 1.6;
+      color: #1f2937;
+      background-color: #f4f6f5;
+      margin: 0;
+      padding: 2rem 1rem;
+    }
+
+    /* Transparent Background Image Overlay */
+    body::before {
+      content: "";
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-image: url("BG.jpg");
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      opacity: 0.12;
+      z-index: -1;
+      pointer-events: none;
+    }
+
+    /* Page Container Width */
+    header,
+    main,
+    footer {
+      max-width: 850px;
+      margin: 0 auto;
+    }
+
+    /* Header Styling */
+    header {
+      background-color: #154734;
+      color: #f9fafb;
+      text-align: center;
+      padding: 2.5rem 2rem;
+      border-radius: 10px;
+      margin-bottom: 1.5rem;
+      box-shadow: 0 4px 12px rgba(21, 71, 52, 0.15);
+    }
+
+    .profile-img {
+      width: 140px;
+      height: 140px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 4px solid #fbbf24;
+      margin-bottom: 1rem;
+    }
+
+    h1 {
+      margin: 0.25rem 0 0.75rem;
+      font-size: 2.2rem;
+      letter-spacing: 0.5px;
+    }
+
+    header hr {
+      border: 0;
+      height: 1px;
+      background-color: #2d6a4f;
+      margin: 1rem auto;
+      max-width: 80%;
+    }
+
+    header p {
+      margin: 0;
+      font-size: 0.95rem;
+      color: #e5e7eb;
+    }
+
+    header a {
+      color: #fde68a;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    header a:hover,
+    header a:focus {
+      text-decoration: underline;
+      color: #ffffff;
+    }
+
+    /* Content Sections */
+    section {
+      background-color: rgba(255, 255, 255, 0.96);
+      padding: 1.75rem 2rem;
+      margin-bottom: 1.5rem;
+      border-radius: 10px;
+      border-left: 5px solid #154734;
+      box-shadow: 0 2px 8px rgba(17, 24, 39, 0.06);
+    }
+
+    h2 {
+      color: #154734;
+      font-size: 1.45rem;
+      margin-top: 0;
+      margin-bottom: 0.75rem;
+      padding-bottom: 0.4rem;
+      border-bottom: 2px solid #e5e7eb;
+    }
+
+    h3 {
+      color: #1f5c43;
+      font-size: 1.1rem;
+      margin-top: 1.25rem;
+      margin-bottom: 0.5rem;
+    }
+
+    p {
+      margin-top: 0;
+      margin-bottom: 0.75rem;
+    }
+
+    /* Lists Styling */
+    ul,
+    ol {
+      margin-top: 0.25rem;
+      margin-bottom: 0.75rem;
+      padding-left: 1.5rem;
+    }
+
+    li {
+      margin-bottom: 0.45rem;
+    }
+
+    /* Footer Styling */
+    footer {
+      text-align: center;
+      padding: 1rem;
+      font-size: 0.9rem;
+      color: #4b5563;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="BG.jpg" alt="Profile photo of Michael Parrish" class="profile-img">
+    <h1>Michael Parrish</h1>
+    <hr>
+    <p>
+      Email: <a href="mailto:mparr@uoregon.edu" title="Send an email to Michael Parrish">mparr@uoregon.edu</a> |
+      Phone: <a href="tel:+19714017293" title="Call Michael Parrish">(971) 401-7293</a> |
+      LinkedIn: <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" title="www.linkedin.com/in/michael-parrish-52894232b
+
+">linkedin.com/in/michaelparrish</a> |
+    </p>
+  </header>
+
+  <main>
+    <section id="about">
+      <h2>Personal Information</h2>
+      <p>
+        I am an undergraduate business major at the University of Oregon with a strong interest in corporate finance, mergers and acquisitions, and investment banking. Outside the classroom, I co-founded a niche fragrance company, Paroisse, where I gained hands-on experience in product development, quality control, and business operations.
+      </p>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <p>
+        <strong>Mountainside High School</strong> — Graduated in 2026 (Beaverton, OR)
+      </p>
+      <p>
+        Relevant Accomplishments: 4.046 GPA, National Honor Society, Varsity Baseball, and Entrepreneurship Capstone
+      </p>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      
+      <h3>Technical Skills</h3>
+      <ul>
+        <li>Microsoft Excel</li>
+        <li>Business Plans</li>
+        <li>Sales</li>
+      </ul>
+
+      <h3>Soft Skills</h3>
+      <ul>
+        <li>Customer Relations</li>
+        <li>Attention to Detail</li>
+        <li>Problem-Solving</li>
+      </ul>
+    </section>
+
+    <section id="projects">
+      <h2>CS110 Projects &amp; Experience</h2>
+      <ol>
+        <li>
+          <strong><a href="project1.html" title="View Project 1 Python Turtle Graphics">Project 1 — Created a Python Turtle Graphics Scene:</a></strong> I developed a geometric character scene using Python's turtle graphics library.
+          </li>
+          <strong><a href="project2.html" title="View Project 2 Refactored Turtle Scene">Project 2 —  Python Turtle Scene With User-Defined Functions:</a></strong> I created a scene from the game, "Getting over it."
+        </li>
+        <li>
+          <strong><a href="project3.html" title="View Project 3 Refactored Turtle Scene">Project 3 — Refactored Turtle Scene:</a></strong> I refactored my code from project 2 to make it more organized and reusable.
+        </li>
+      </ol>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Michael Parrish. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
